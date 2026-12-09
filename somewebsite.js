@@ -43,6 +43,15 @@ window.FRIEND_SITES = [
         button: "前往"
     },
     {
+        name: "Kevin",
+        url: "https://kevin.com.tw/",
+        description: "我不知道要說什麼，所以我說這個證明我說了",
+        avatar: "https://kevin.com.tw/upload/kevin.png?width=400",
+        banner: "https://kevin.com.tw/upload/decor2-c-cloud.png",
+        background: "friends/example-bg.svg",
+        button: "前往"
+    },
+    {
         name: "範例友站",
         url: "https://example.com/",
         description: "這是一個範例卡片，換成你朋友的網站資料就可以了(我保留他因為方便複製:>)。",
