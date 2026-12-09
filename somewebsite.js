@@ -52,6 +52,15 @@ window.FRIEND_SITES = [
         button: "前往"
     },
     {
+        name: "LALALA",
+        url: "https://lalala.wtf/",
+        description: "百合萬歲",
+        avatar: "https://lalala.wtf/web.jpg",
+        banner: "friends/example-banner.svg",
+        background: "friends/example-bg.svg",
+        button: "前往"
+    },
+    {
         name: "範例友站",
         url: "https://example.com/",
         description: "這是一個範例卡片，換成你朋友的網站資料就可以了(我保留他因為方便複製:>)。",
