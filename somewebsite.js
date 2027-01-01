@@ -70,6 +70,15 @@ window.FRIEND_SITES = [
         button: "前往"
     },
     {
+        name: "LuChen411",
+        url: "https://luchen411.github.io/",
+        description: "嗨你好我是411，马来西亚的珍稀物种",
+        avatar: "https://luchen411.github.io/avatar.png",
+        banner: "https://luchen411.github.io/banner.png",
+        background: "friends/example-bg.svg",
+        button: "认识我！"
+    },
+    {
         name: "範例友站",
         url: "https://example.com/",
         description: "這是一個範例卡片，換成你朋友的網站資料就可以了(我保留他因為方便複製:>)。",
